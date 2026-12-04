@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://available-honest-flickr-techno.trycloudflare.com/api/orders"
+  orderEndpoint: "https://brakes-ata-aspect-beta.trycloudflare.com/api/orders"
 };
