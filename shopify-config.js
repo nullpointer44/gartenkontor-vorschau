@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://existence-lakes-helps-cheap.trycloudflare.com/api/orders"
+  orderEndpoint: "https://singing-covered-crowd-chicago.trycloudflare.com/api/orders"
 };
