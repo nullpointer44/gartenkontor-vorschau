@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://fireplace-recreational-approach-eggs.trycloudflare.com/api/orders"
+  orderEndpoint: "https://paul-anticipated-spectacular-syracuse.trycloudflare.com/api/orders"
 };
