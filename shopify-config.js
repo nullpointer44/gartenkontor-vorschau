@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://winston-constraint-garlic-christina.trycloudflare.com/api/orders"
+  orderEndpoint: "https://impression-explicitly-spas-unfortunately.trycloudflare.com/api/orders"
 };
