@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://disposal-door-vid-visibility.trycloudflare.com/api/orders"
+  orderEndpoint: "https://turbo-heat-consultancy-accidents.trycloudflare.com/api/orders"
 };
