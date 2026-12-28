@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://batteries-friend-advertise-chicago.trycloudflare.com/api/orders"
+  orderEndpoint: "https://naples-producers-provides-experimental.trycloudflare.com/api/orders"
 };
