@@ -6,5 +6,5 @@ window.SHOPIFY_CONFIG = {
   storefrontToken: "",   // Storefront API access token (public)
   apiVersion: "2025-07",
   // Bestell-Router des Admin-Tools (Bestellungen der Vorschau-Kasse werden an die Außendienstler gemeldet; leer = aus)
-  orderEndpoint: "https://radar-checked-ruth-euro.trycloudflare.com/api/orders"
+  orderEndpoint: "https://accommodations-grey-blvd-trying.trycloudflare.com/api/orders"
 };
